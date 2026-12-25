@@ -1,0 +1,5 @@
+true heights, Opus positions angle 3 shut
+Opus key 1 heights, true positions angle 0 shut
+Opus key 1 with pin 4 height fixed angle 3 shut
+Opus key 1 with pin 6 height fixed angle 3 shut
+Opus key 1 with pins 4 and 6 fixed angle 3 shut
