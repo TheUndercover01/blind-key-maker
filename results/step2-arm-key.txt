@@ -1,0 +1,43 @@
+lock  0 correct key   short 0.0, angle 87.4, bolt -6.1, door 42.0, peak_contact 109.1 OPEN
+lock  1 correct key   short 0.0, angle 87.2, bolt -6.1, door 44.4, peak_contact 93.0 OPEN
+lock  2 correct key   short 0.0, angle 86.8, bolt -6.1, door 43.7, peak_contact 454.3 OPEN
+lock  3 correct key   short 0.0, angle 87.1, bolt -6.1, door 37.6, peak_contact 146.2 OPEN
+lock  4 correct key   short 0.0, angle 87.5, bolt -6.1, door 41.3, peak_contact 125.2 OPEN
+lock  5 correct key   short 0.0, angle 86.9, bolt -6.1, door 44.7, peak_contact 88.4 OPEN
+lock  6 correct key   short 0.0, angle 86.6, bolt -6.1, door 44.8, peak_contact 723.1 OPEN
+lock  7 correct key   short 0.0, angle 86.9, bolt -6.1, door 47.9, peak_contact 125.6 OPEN
+lock  8 correct key   short 0.0, angle 86.9, bolt -6.1, door 41.6, peak_contact 203.1 OPEN
+lock  9 correct key   short 0.0, angle 86.9, bolt -6.1, door 43.2, peak_contact 258.7 OPEN
+lock 10 correct key   short 0.0, angle 86.5, bolt -6.1, door 45.3, peak_contact 110.4 OPEN
+lock 11 correct key   short 0.0, angle 86.8, bolt -6.1, door 42.1, peak_contact 902.3 OPEN
+lock 12 correct key   short 0.0, angle 87.1, bolt -6.1, door 39.0, peak_contact 471.7 OPEN
+lock 13 correct key   short 0.0, angle 86.7, bolt -6.1, door 37.9, peak_contact 126.7 OPEN
+lock 14 correct key   short 0.0, angle 87.0, bolt -6.1, door 41.3, peak_contact 81.5 OPEN
+lock 15 correct key   short 0.0, angle 86.8, bolt -6.1, door 37.7, peak_contact 153.5 OPEN
+lock 16 correct key   short 0.0, angle 87.5, bolt -6.1, door 42.0, peak_contact 297.6 OPEN
+lock 17 correct key   short 0.0, angle 85.9, bolt -6.1, door 48.2, peak_contact 132.2 OPEN
+lock 18 correct key   short 0.0, angle 86.9, bolt -6.1, door 48.9, peak_contact 136.7 OPEN
+lock 19 correct key   short 0.0, angle 86.8, bolt -6.1, door 44.1, peak_contact 91.9 OPEN
+lock  0 pin 0 +1 mm short 0.0, angle 3.1, bolt 0.0, door 0.0, peak_contact 287.8 SHUT
+lock  1 pin 1 -1 mm short 0.0, angle 1.8, bolt 0.0, door 0.0, peak_contact 187.8 SHUT
+lock  2 pin 2 +1 mm short 0.0, angle 3.2, bolt 0.0, door 0.0, peak_contact 205.9 SHUT
+lock  3 pin 3 -1 mm short 0.0, angle 1.3, bolt 0.0, door 0.0, peak_contact 233.9 SHUT
+lock  4 pin 4 +1 mm short 0.0, angle 3.1, bolt 0.0, door 0.0, peak_contact 267.5 SHUT
+lock  5 pin 0 -1 mm short 0.0, angle 0.3, bolt 0.0, door 0.0, peak_contact 268.9 SHUT
+lock  6 pin 1 +1 mm short 0.0, angle 3.2, bolt 0.0, door 0.0, peak_contact 765.4 SHUT
+lock  7 pin 2 -1 mm short 0.0, angle 0.3, bolt 0.0, door 0.0, peak_contact 191.8 SHUT
+lock  8 pin 3 +1 mm short 0.0, angle 3.1, bolt 0.0, door 0.0, peak_contact 256.6 SHUT
+lock  9 pin 4 -1 mm short 0.0, angle 2.3, bolt 0.0, door 0.0, peak_contact 282.8 SHUT
+lock 10 pin 0 +1 mm short 0.0, angle 3.1, bolt 0.0, door 0.0, peak_contact 216.9 SHUT
+lock 11 pin 1 -1 mm short 0.0, angle 1.3, bolt 0.0, door 0.0, peak_contact 192.2 SHUT
+lock 12 pin 2 +1 mm short 0.0, angle 3.1, bolt 0.0, door 0.0, peak_contact 281.2 SHUT
+lock 13 pin 3 -1 mm short 0.0, angle 0.8, bolt 0.0, door 0.0, peak_contact 170.4 SHUT
+lock 14 pin 4 +1 mm short 0.0, angle 3.2, bolt 0.0, door 0.0, peak_contact 223.6 SHUT
+lock 15 pin 0 -1 mm short 0.0, angle 2.3, bolt 0.0, door 0.0, peak_contact 552.4 SHUT
+lock 16 pin 1 +1 mm short 0.0, angle 3.2, bolt 0.0, door 0.0, peak_contact 1275.8 SHUT
+lock 17 pin 2 -1 mm short 0.0, angle 0.3, bolt 0.0, door 0.0, peak_contact 185.6 SHUT
+lock 18 pin 3 +1 mm short 0.0, angle 3.1, bolt 0.0, door 0.0, peak_contact 256.6 SHUT
+lock 19 pin 4 -1 mm short 0.0, angle 1.8, bolt 0.0, door 0.0, peak_contact 205.4 SHUT
+correct key opened the door 20 of 20 (want all)
+wrong key opened the door 0 of 20 (want 0)
+PASS

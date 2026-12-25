@@ -1,0 +1,21 @@
+{'positions': [4.2, 10.2, 16.2, 22.2, 28.2, 34.2, 40.2, 46.2, 52.15, 58.1, 64.05, 70.0, 75.5, 80.0, 85.0], 'heights': [8.0, 7.0, 5.5, 4.47, 6.2, 7.87, 7.3, 6.7, 6.2, 5.6, 6.9, 8.03, 6.0, 2.0, 0.0]} {'short': 0.015267057783178684, 'angle': 85.85712892144674, 'bolt': -6.09403773969756, 'door': 49.70458224316087, 'peak_contact': 132.85193278708627}
+acecc4e0 true key angle 85 door 39 OPEN
+acecc4e0 pin 1 one step off angle 1 door 0 shut
+acecc4e0 pin 2 one step off angle 1 door 0 shut
+acecc4e0 pin 3 one step off angle 1 door 0 shut
+acecc4e0 pin 4 one step off angle 0 door 0 shut
+acecc4e0 pin 5 one step off angle 1 door 0 shut
+acecc4e0 pin 6 one step off angle 1 door 0 shut
+d24919ed true key angle 86 door 48 OPEN
+d24919ed pin 1 one step off angle 1 door 0 shut
+d24919ed pin 2 one step off angle 1 door 0 shut
+d24919ed pin 3 one step off angle 1 door 0 shut
+d24919ed pin 4 one step off angle 1 door 0 shut
+d24919ed pin 5 one step off angle 1 door 0 shut
+23b0c154 true key angle 86 door 50 OPEN
+23b0c154 pin 1 one step off angle 1 door 0 shut
+23b0c154 pin 2 one step off angle 1 door 0 shut
+23b0c154 pin 3 one step off angle 1 door 0 shut
+23b0c154 pin 4 one step off angle 1 door 0 shut
+23b0c154 pin 5 one step off angle 1 door 0 shut
+23b0c154 winning key again angle 86 door 50 OPEN
