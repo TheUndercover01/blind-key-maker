@@ -20,6 +20,8 @@ Claude had at most 3 keys per lock and one attempt at each. Everything is simula
 
 <sub>Cut open for you to see. Claude never saw this.</sub>
 
+The locks were held in a separate server process, and their secrets were sealed with a SHA-256 hash before the run. The player had no camera and no shell access to those secrets.
+
 ## Run it
 
 ```
