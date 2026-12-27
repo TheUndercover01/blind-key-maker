@@ -1,6 +1,6 @@
 # Blind Key-Maker: everything in one document
 
-**For the writer of the thread:** this file is the full source. Part 1 is the story, part 2 is how it was built, part 3 is the complete record of what Claude thought and did. Every number here comes from saved files in this repository. Quotes are word for word. Section 3 says which claims are safe and which are not.
+This file has everything. Part 1 is the story, part 2 is how it was built, part 3 is the complete record of what Claude thought and did. Every number here comes from saved files in this repository. Quotes are word for word. Section 3 says which claims are safe and which are not.
 
 ---
 
@@ -56,7 +56,7 @@ A simulated robot arm stands in front of a locked door. Claude Opus 5.6 controls
 - That it beats ordinary code. On the simple locks a short script opened 2 of the same 3. On the realistic locks that script opened 0 of 3, but it was never tuned for them, so it isn't a fair contest.
 - That 1 of 3 is a success rate. Three locks is far too few for that.
 
-**Worth saying openly in the thread:** it is a simulation, and it opened 1 of the 3 realistic locks. The honest version is also the better story: it fails, corrects itself, and wins on the last key.
+**In short:** it is a simulation, and it opened 1 of the 3 realistic locks. It failed twice, corrected itself, and opened that one with its last key.
 
 ## 4. The best story: lock A, step by step
 
@@ -111,7 +111,7 @@ Heights in mm, as the key needs them. The true heights were sealed until all thr
 
 Claude does all of this from seven torque numbers per row. No height, position or lock angle is ever shown to it.
 
-## 7. Facts that make good lines
+## 7. Numbers worth knowing
 
 - It feels the lock through the robot's joints, like finding a key's shape through your own shoulder and elbow.
 - The probe's ball is 2.4 mm across. The working window for each cut is about 0.3 mm.
@@ -120,16 +120,22 @@ Claude does all of this from seven torque numbers per row. No height, position o
 - With 10 depths on each of 5 pins, the lock rules allow {{K5}} different keys. With 6 pins, {{K6}}. Claude gets 3 tries, and is not told that the depths come in steps.
 - A key with a single cut one step off does not open these locks: 0 of 44 in testing, against 44 of 44 for the right key.
 
-## 8. Material for the video
+## 8. The videos
 
-**Suggested spine:** lock A. Blind, five bumps, first pin lets go, key 1 jams, key 2 jams, one key left, door opens.
+Both show the winning attempt on lock A. The robot, pins and door move as they did in the saved run (`results/blind2/motion_23b0c154.npz`), sped up, slowed down and cut to the useful parts. The code that draws them is in `film/`.
 
-- Everything can be drawn from saved motion (100 frames a second), with no new run needed: `results/blind2/motion_23b0c154.npz`. It holds every probe move and all three key attempts.
-- The torques Claude saw are in `results/blind2/log_23b0c154.jsonl`, so the graph on screen can be the real one.
-- If the lock is shown cut open, label it so nobody thinks Claude could see it.
-- The three moments to make big: a pin letting go, "one key left", and the bolt pulling back.
+- `media/key_takes_shape.mp4`: the robot pushes each pin and the key takes shape.
+- `media/push_until_it_clicks.mp4`: a person picks a lock, then the robot does the same thing.
 
-**Pictures already in the repo**
+**What the videos simplify**
+
+- The lock is cut open so you can see inside. Claude never saw this.
+- The key takes shape while the pins are pushed. In the real attempt Claude measured first and then had whole keys made. The key shown is the third one, which opened the door. The first two are not shown.
+- The arm's bend is drawn 15 times bigger. The real bend is about 2.4 mm, worked out from the push force, not measured.
+- The lines under "Claude thinks" were written for the video. Claude's real words are in part 3.
+- The person's hand is a 3D model, there to explain the idea.
+
+**Pictures**
 
 | File | Shows |
 |---|---|
@@ -283,7 +289,7 @@ Time leaves out the wait for the usage limit.
 | `hardtest.py`, `keytest.py`, `checks/` | The tests in section 14 |
 | `results/blind1/`, `results/blind2/` | Truth, torque logs, motion and thinking for all six attempts |
 | `results/blind1/play_code/` | The exact player code used in test 1 |
-| `STATE.md`, `BRIEF.md` | Working notes and the original plan |
+| `media/`, `film/` | The two videos, and the code that draws them |
 
 ---
 

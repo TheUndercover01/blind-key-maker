@@ -9,3 +9,5 @@ pictures/raw_*
 pictures/test*
 pictures/sheet.png
 diag.py
+film/build/
+film/.blender/
